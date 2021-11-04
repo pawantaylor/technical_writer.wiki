@@ -1,11 +1,14 @@
 # Table Of Content
 1. [Document Heading](#Document-Heading)
 2. [Document Sub-title](#Document-Sub-Title)
+2. [Table in Document](#table-in-document)
 
 
 # Document Heading
 ## Document Sub-title
 Here is my sample Document main text
+
+# Table in Document
 
 | column 1 | column 2 | column 3 |
 --- | --- | ---
