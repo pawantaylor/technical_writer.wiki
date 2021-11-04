@@ -7,3 +7,6 @@ Here is my sample Document main text
 | text 1 | text 2 | text 3 |
 
 ![Two Bird Images](https://github.com/pawantaylor/technical_writer/blob/main/bird%20image.jpeg)
+
+If you need further assistance, you can contact us.
+[Email Us](mailto:pawantaylor18@gmail.com)
