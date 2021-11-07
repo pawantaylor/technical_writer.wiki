@@ -17,3 +17,10 @@ The Calculator app in your phone offers a wide range of features that can be use
 * **Exchange Rate Calculation:** Find the currency equivalent of a number as per the international exchange rates.
 
 # Calculate Sum of Two Items
+
+1. Enter the price of first item (coffee = 1).
+2. Enter the operation you want to perform. (**+** in this case)
+3. Enter the price of second item. (sandwich = 2)
+4. Press **=** to find the total amount. (total bill)
+
+If you need any more assistance, you can contact us at [Support](mailto:pawantaylor18@gmail.com)
