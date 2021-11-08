@@ -94,3 +94,6 @@ Yes, Gmail offers the Hangout feature for chatting options.
 **7. Is there an app for Gmail?**
 
 Yes, Gmail has an app for Android, iOS, Windows and most of the popular operating systems.
+
+
+For any other assistance, you can contact the **Help and Support** team of Google. 
