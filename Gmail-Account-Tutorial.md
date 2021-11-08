@@ -7,6 +7,10 @@
 
 ## 1. Gmail and its Application
 Gmail is a email service provided by Google that offers a wide range of applications. 
+
+**What is an email?**
+
+Email or electronic mail is a type of service that is used to send and receive text messages along attachments (media files such as photos, videos, documents, links, etc.) over the internet in a formal way.
 ### What is Gmail?
 The Gmail or Google Mail is a free service provided by Google that can be used to send and receive e-mails (electronic mails) over the internet. Gmail offers a wide range of services from exchanging emails to signing up on various websites and applications. It is also used to integrate with other Google services such as Drive, Docs, Hangout, Meet, etc. and has been an essential part of everyday applications. 
 ### Why should I use Gmail?
@@ -56,3 +60,37 @@ You can send your first email by following the given steps:
 7. Click on the send button.
 
 ## 5. Gmail FAQs
+
+**1. Is Gmail totally free?**
+
+Yes, the basic services provided by Gmail are free and you only need to pay in case you want an increased storage or some extra features.
+
+
+**2. Is Gmail safe to use?**
+
+Gmail uses Google's end-to-end encryption method which is very secure and safe. Although, someone can hack your gmail account and access your information, which is why you should use a strong password.
+
+
+**3. What if I forgot my Gmail password?**
+
+Gmail offers the forgot password option where you can enter your other details and verify account ownership to reset the password.
+
+
+**4. Can I access my deleted emails in Gmail?**
+
+Yes, Gmail never deletes your emails, unless you send them to trash. Even after deleting a mail, it stays in the trash for 30 days.
+
+
+**5. What is the attachment limit in Gmail?**
+
+Gmail offers a free 25MB attachment size limit, where you can send photos or videos without any compression.
+
+
+**6. Can Gmail be used for chatting?**
+
+Yes, Gmail offers the Hangout feature for chatting options.
+
+
+**7. Is there an app for Gmail?**
+
+Yes, Gmail has an app for Android, iOS, Windows and most of the popular operating systems.
