@@ -13,6 +13,9 @@ Gmail is a email service provided by Google that offers a wide range of applicat
 Email or electronic mail is a type of service that is used to send and receive text messages along attachments (media files such as photos, videos, documents, links, etc.) over the internet in a formal way.
 ### What is Gmail?
 The Gmail or Google Mail is a free service provided by Google that can be used to send and receive e-mails (electronic mails) over the internet. Gmail offers a wide range of services from exchanging emails to signing up on various websites and applications. It is also used to integrate with other Google services such as Drive, Docs, Hangout, Meet, etc. and has been an essential part of everyday applications. 
+
+![Gmail](https://github.com/pawantaylor/technical_writer/blob/main/What%20is%20Gmail.png)
+
 ### Why should I use Gmail?
 Gmail is primarily used to exchange emails over the internet, but it offers a lot more. 
 * You will need an email address to sign up and access most of the internet services. 
@@ -36,6 +39,8 @@ Gmail offers a wide range of email and other Google features that includes:
 * Google Calendar: It offers free access to the calendar services where you can plan and organize your meetings, appointments and more.
 * Google Docs: It can be used to create and edit documents online along with sharing it with other users. 
 
+![Google Services](https://github.com/pawantaylor/technical_writer/blob/main/Google%20Services.png)
+
 **Gmail for Business:** You can use Gmail for your business needs where you will get a professional Gmail account, 24/7 support, increased storage, advanced security and controls. 
 
 ## 3. How to create your Gmail Account?
@@ -49,6 +54,8 @@ You can create a Gmail account by the following the given steps:
 6. Add and verify your phone number for extra security.
 7. Click Next and verify.
 
+![Create Gmail Account](https://github.com/pawantaylor/technical_writer/blob/main/Create%20Gmail%20Account.jpeg)
+
 ## 4. How to send an email in Gmail?
 You can send your first email by following the given steps:
 1. Open your Gmail account.
@@ -58,6 +65,8 @@ You can send your first email by following the given steps:
 5. Write your message.
 6. Add any attachments that you want to send. (Optional)
 7. Click on the send button.
+
+![Send an Email](https://github.com/pawantaylor/technical_writer/blob/main/Screenshot%202021-11-08%20at%2011.53.31%20AM.png)
 
 ## 5. Gmail FAQs
 
